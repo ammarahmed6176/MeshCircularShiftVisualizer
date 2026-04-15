@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mesh Circular Shift Visualizer</title>
+    <!-- SEO Best Practices -->
+    <meta name="description" content="Interactive web application visualizing circular q-shift operations on a 2D mesh topology.">
+    <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Mesh Circular Shift Visualizer</h1>
+            <p style="color: var(--text-muted); margin-top: 5px;">Parallel Computing - 2-Stage Mesh Shift Algorithm</p>
+        </header>
+
+        <section class="controls-complexity-wrapper">
+            <!-- Rendered via JS Component Controls -->
+            <div id="control-panel-container"></div>
+
+            <!-- Rendered via JS Component Complexity -->
+            <div id="complexity-panel-container"></div>
+        </section>
+
+        <section class="mesh-container-wrapper">
+            <div class="state-label" id="current-state-label">INITIAL STATE</div>
+            
+            <!-- Rendered via JS Component MeshGrid -->
+            <div id="mesh-grid-container" class="mesh-grid"></div>
+        </section>
+    </div>
+
+    <!-- ES Module Script Load -->
+    <script type="module" src="./src/index.js"></script>
+</body>
+</html>
